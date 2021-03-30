@@ -2,7 +2,7 @@
 ---
 ## Initial Draft
 
-<p><img src="https://github.com/aprilrpil/finding-fit.github.io/blob/master/assets/img/group2/PE1%20Website%20Draft_1.jpg" alt="PE 1 website sketch draft page 1" width="800" style="align-self:center"/></p>
+<p><img src="https://github.com/aprilrpil/finding-fit.github.io/blob/master/assets/img/group2/PE1%20Website%20Draft_1.jpg" alt="PE 1 website sketch draft page 1" width="800"/></p>
 <p><img src="https://github.com/aprilrpil/finding-fit.github.io/blob/master/assets/img/group2/PE1%20Website%20Draft_2.jpg" alt="PE 1 website sketch draft page 2" width="800"/><p>
 
 ***
